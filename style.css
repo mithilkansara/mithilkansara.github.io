@@ -12,3 +12,5 @@ header nav{flex-wrap:wrap;gap:12px 24px;font-size:14px}.status{display:inline-bl
 
 /* Final rubric review */
 header{gap:24px}header nav{gap:10px 18px;font-size:14px;justify-content:flex-end}.critique{margin-top:24px;padding:20px;border:1px solid #75a7ff35;background:#75a7ff08;border-radius:10px}.critique h4{margin:0 0 12px;color:var(--teal)}.contact-email{color:var(--teal);overflow-wrap:anywhere}.references{font-size:14px;color:var(--muted)}.references p{max-width:850px}.project h2,.resume-overview h2{font:700 27px/1.4 var(--heading)}@media(max-width:800px){header{position:relative;align-items:center;flex-direction:column}header nav{justify-content:center}.brand span{display:block}html{scroll-padding-top:20px}}@media(max-width:560px){header nav{font-size:14px;gap:10px 16px}nav a:last-child{display:block}.critique{padding:16px}.hero{padding-top:36px}.hero-bottom p{font-size:15px}.project h2{font-size:24px}footer{font-size:13px}}
+
+.portfolio-video{display:block;width:100%;height:auto;max-height:75vh;background:#000;border:1px solid #292c38;border-radius:12px;margin:24px 0;}
